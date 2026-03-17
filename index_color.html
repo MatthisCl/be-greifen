@@ -201,22 +201,22 @@
                 <p class="text-sm md:text-base text-slate-600 mb-6 md:mb-8">Ganz wichtig ist uns auch, dass das Lernen wieder Spaß macht!</p>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-1.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_1.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-2.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_2.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-3.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_3.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-4.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_4.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-5.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_5.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                     <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
-                        <img src="images/lernspiel-6.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
+                        <img src="images/lernspiel_6.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                 </div>
             </div>
@@ -225,7 +225,7 @@
 
     <section id="team" class="py-16 md:py-20 px-4 md:px-6 bg-paper">
         <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 md:mb-10">Das Team…</h2>
+            <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 md:mb-10">Das Team</h2>
             <p class="text-base md:text-lg text-slate-600 mb-8 md:mb-10 px-2">
                 Inzwischen sind wir 2 Lerntherapeutinnen und 3 ehemalige Lehrerinnen mit viel Erfahrung. Wir stehen im regen Austausch, beraten uns gegenseitig und bilden uns fort.
             </p>
@@ -233,7 +233,7 @@
             <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100 max-w-2xl mx-auto text-center md:text-left flex flex-col md:flex-row gap-6 md:gap-8 items-center md:items-start">
                 
                 <div class="w-32 h-32 md:w-40 md:h-40 shrink-0 rounded-full overflow-hidden border-4 border-brand-blue/20 shadow-sm mx-auto md:mx-0">
-                    <img src="images/birgit_schulz_portrait.jpg" alt="Portrait Birgit Schulz" class="w-full h-full object-cover bg-slate-200">
+                    <img src="images/leitung.jpg" alt="Portrait Birgit Schulz" class="w-full h-full object-cover bg-slate-200">
                 </div>
                 
                 <div>
@@ -256,8 +256,6 @@
     <section id="referenzen" class="py-16 md:py-20 px-4 md:px-6 bg-paper-dark">
         <div class="max-w-5xl mx-auto text-center">
             <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-4">Erfolge & Referenzen</h2>
-            <p class="text-sm md:text-base text-slate-600 mb-8 md:mb-12">Hier einige Referenzen von erfolgreichen Klienten:</p>
-
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
                 <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
                     „Ich kann jetzt lesen!“
@@ -275,7 +273,7 @@
                     „Das habe ich jetzt richtig gut verstanden.“
                 </blockquote>
                 <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
-                    „Ich hab´ jetzt keine Angst mehr!“
+                    „Ich habe jetzt keine Angst mehr!“
                 </blockquote>
             </div>
         </div>
@@ -331,12 +329,10 @@
         const menu = document.getElementById('mobile-menu');
         const links = menu.querySelectorAll('a');
 
-        // Menü auf- und zuklappen
         btn.addEventListener('click', () => {
             menu.classList.toggle('hidden');
         });
 
-        // Menü schließen, wenn ein Link geklickt wird
         links.forEach(link => {
             link.addEventListener('click', () => {
                 menu.classList.add('hidden');
