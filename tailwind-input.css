@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand-blue: #4A72B2;
+    --color-brand-red: #D96C6C;
+    --color-brand-green: #9EBA4F;
+    --color-brand-yellow: #E6D05E;
+    --color-paper: #F7F9FC;
+    --color-paper-dark: #EDF1F7;
+
+    --font-sans: 'Helvetica Neue', Arial, sans-serif;
+    --font-serif: Georgia, serif;
+}
+
+.offer-card {
+    @apply bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border-t-4;
+}
+
+.game-tile {
+    @apply rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square;
+}
+
+.quote-card {
+    @apply bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base flex items-center justify-center text-center;
+}

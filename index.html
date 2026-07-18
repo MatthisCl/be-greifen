@@ -5,27 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lerntherapie be-greifen</title>
     <meta name="description" content="Lerntherapie be-greifen: Diagnostik, Beratung und Therapie bei Dyskalkulie, Legasthenie und Lernschwierigkeiten.">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        'brand-blue': '#4A72B2',   
-                        'brand-red': '#D96C6C',    
-                        'brand-green': '#9EBA4F',  
-                        'brand-yellow': '#E6D05E', 
-                        'paper': '#F7F9FC',        
-                        'paper-dark': '#EDF1F7',   
-                    },
-                    fontFamily: {
-                        sans: ['Helvetica Neue', 'Arial', 'sans-serif'],
-                        serif: ['Georgia', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <link rel="stylesheet" href="styles.css">
     <style>
         .btn-hover {
             transition: all 0.3s ease-in-out;
@@ -94,19 +74,16 @@
         </div>
     </nav>
 
-    <header class="header-bg pt-28 pb-16 md:pt-48 md:pb-32 px-4 md:px-6 text-center">
+    <header class="header-bg pt-28 pb-16 md:pt-48 md:pb-20 px-4 md:px-6 text-center">
         <div class="max-w-4xl mx-auto header-content">
-            <span class="inline-block py-1 px-3 rounded-full bg-white text-brand-blue text-[10px] md:text-xs font-bold tracking-widest mb-4 md:mb-6 shadow-sm uppercase border border-slate-100">
-                Praxis für Lerntherapie
-            </span>
             <h1 class="text-3xl sm:text-4xl md:text-6xl font-serif text-slate-800 mb-4 md:mb-6 auto-hyphens">
                 Lerntherapie be-greifen
             </h1>
             <p class="text-lg sm:text-xl md:text-2xl text-slate-600 mb-6 md:mb-8 font-light max-w-2xl mx-auto">
-                Hier finden Sie Hilfe für Kinder und Jugendliche.
+                Ich helfe Kindern und Jugendlichen, wieder mit Freude und Zuversicht ans Lernen heranzugehen.
             </p>
             <p class="text-base md:text-lg text-slate-600 mb-8 max-w-2xl mx-auto px-2">
-                Als Lerntherapeutin biete ich Ihnen Diagnostik, Beratung und Therapie rund ums Lernen an. Eine intensive und individuelle Betreuung gehört mit zum Konzept.
+                Ich begleite Kinder und Jugendliche ganz individuell auf ihrem Lernweg – mit viel Geduld, Erfahrung und Freude an kleinen Fortschritten.
             </p>
             <a href="#kontakt" class="btn-hover inline-block px-6 py-3 md:px-8 md:py-4 bg-brand-blue text-white rounded-full text-base md:text-lg font-medium shadow-lg hover:opacity-90 transition auto-hyphens w-full sm:w-auto max-w-xs sm:max-w-none mx-auto leading-snug">
                 Kostenloses Informationsgespräch
@@ -116,41 +93,41 @@
 
     <section id="hilfe" class="py-16 md:py-20 px-4 md:px-6">
         <div class="max-w-4xl mx-auto text-center md:text-left">
-            <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 md:mb-8 text-center">Wann wir helfen können</h2>
+            <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 md:mb-8 text-center">Wann ich Ihnen helfen kann</h2>
             <p class="text-base md:text-lg mb-8 md:mb-12 leading-relaxed text-center px-2">
-                Bei diesen oder ähnlichen Problemen sind Sie hier richtig!
+                Erkennen Sie eines dieser Probleme wieder? Dann sind Sie bei mir genau richtig!
             </p>
             
             <div class="bg-white p-5 sm:p-8 md:p-10 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100 max-w-3xl mx-auto">
                 <ul class="space-y-4 md:space-y-5 text-base md:text-lg text-left list-disc list-outside pl-6">
-                    <li class="text-brand-blue"><span class="text-slate-600">das Erlernen von Lesen oder Schreiben mühevoll erscheint</span></li>
-                    <li class="text-brand-red"><span class="text-slate-600">das Rechnen nur zählend funktioniert und mathematische Zusammenhänge nicht greifbar erscheinen</span></li>
-                    <li class="text-brand-green"><span class="text-slate-600">das Gelernte nicht im Kopf bleiben will</span></li>
-                    <li class="text-brand-yellow"><span class="text-slate-600">keine Motivation mehr zum Lernen vorhanden ist</span></li>
-                    <li class="text-brand-blue"><span class="text-slate-600">es mit der Konzentration nicht klappt</span></li>
-                    <li class="text-brand-red"><span class="text-slate-600">das Lernen mit Verweigerung oder Angst verbunden wird</span></li>
+                    <li class="text-brand-blue"><span class="text-slate-600">das Erlernen von Lesen oder Schreiben erscheint mühevoll</span></li>
+                    <li class="text-brand-red"><span class="text-slate-600">das Rechnen funktioniert nur zählend und mathematische Zusammenhänge erscheinen nicht greifbar</span></li>
+                    <li class="text-brand-green"><span class="text-slate-600">das Gelernte will nicht im Kopf bleiben</span></li>
+                    <li class="text-brand-yellow"><span class="text-slate-600">es ist keine Motivation mehr zum Lernen vorhanden</span></li>
+                    <li class="text-brand-blue"><span class="text-slate-600">es klappt mit der Konzentration nicht</span></li>
+                    <li class="text-brand-red"><span class="text-slate-600">das Lernen wird mit Verweigerung oder Angst verbunden</span></li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <section id="angebote" class="py-16 md:py-24 px-4 md:px-6 bg-paper-dark">
+    <section id="angebote" class="py-16 md:py-20 px-4 md:px-6 bg-paper-dark">
         <div class="max-w-5xl mx-auto">
             <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 text-center">Diagnostik & Therapie</h2>
             <p class="text-center text-base md:text-lg text-slate-600 mb-10 md:mb-12 max-w-3xl mx-auto">
-                Grundsätzlich erfolgt eine lerntherapeutische Begleitung in einem Einzel-Setting. Je nach Wunsch resultieren Angebote für Diagnose und Fördermöglichkeiten. In der Therapie suchen wir nach Stärken des Schülers und verfolgen einen lösungsorientierten Ansatz.
+                Ich arbeite grundsätzlich im Einzel-Setting – ganz auf Ihr Kind zugeschnitten. Je nach Bedarf biete ich Diagnostik und passende Fördermöglichkeiten an. Dabei suche ich gemeinsam mit Ihrem Kind nach seinen Stärken und verfolge einen lösungsorientierten Ansatz.
             </p>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 mb-12 md:mb-16">
-                <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border-t-4 border-brand-blue md:col-span-2">
+                <div class="offer-card border-brand-blue md:col-span-2">
                     <h3 class="text-xl md:text-2xl font-serif text-brand-blue mb-3 md:mb-4">Diagnostik</h3>
-                    <p class="text-slate-600 mb-3 md:mb-4 text-sm md:text-base">Zu Beginn einer Fördermaßnahme ist es wichtig, die Lernausgangslage und den Wissensstand des Schülers herauszufinden, um dann gezielt mit ihm üben zu können.</p>
-                    <p class="text-slate-600 text-sm md:text-base">Hier stehen uns verschiedene Testverfahren zur Überprüfung der Lese-Fähigkeit, der Rechtschreibung und der Rechenfertigkeiten zur Verfügung. Intelligenz-Tests werden nicht durchgeführt.</p>
+                    <p class="text-slate-600 mb-3 md:mb-4 text-sm md:text-base">Bevor wir beginnen, nehme ich mir Zeit, die Lernausgangslage und den Wissensstand Ihres Kindes herauszufinden – nur so kann ich gezielt mit ihm üben.</p>
+                    <p class="text-slate-600 text-sm md:text-base">Dafür nutze ich verschiedene Testverfahren zur Überprüfung der Lese-Fähigkeit, der Rechtschreibung und der Rechenfertigkeiten. Intelligenz-Tests führe ich bewusst nicht durch.</p>
                 </div>
 
-                <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border-t-4 border-brand-green">
+                <div class="offer-card border-brand-green">
                     <h3 class="text-xl md:text-2xl font-serif text-slate-800 mb-3 md:mb-4">Dyskalkulie-Therapie</h3>
-                    <p class="mb-4 text-slate-600 text-sm md:text-base">Es hat sich herauskristallisiert, dass die betroffenen Kinder keine innere Vorstellung von Zahlen als Mengen haben. Dies führt dazu, dass sie überwiegend zählend rechnen.</p>
+                    <p class="mb-4 text-slate-600 text-sm md:text-base">In meiner Arbeit erlebe ich immer wieder, dass betroffene Kinder keine innere Vorstellung von Zahlen als Mengen haben. Dadurch rechnen sie überwiegend zählend.</p>
                     <ul class="space-y-2 text-slate-600 mb-4 list-disc list-outside text-sm md:text-base pl-5">
                         <li>Kleinschrittiges und individuelles Lernen</li>
                         <li>Handelndes Rechnen mit greifbarem Material</li>
@@ -160,44 +137,44 @@
                     </ul>
                 </div>
 
-                <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border-t-4 border-brand-red">
+                <div class="offer-card border-brand-red">
                     <h3 class="text-xl md:text-2xl font-serif text-slate-800 mb-3 md:mb-4 auto-hyphens">Legasthenie-Therapie</h3>
-                    <p class="mb-4 text-slate-600 text-sm md:text-base">Legastheniker nehmen die Welt anders wahr, als ihre Mitschüler. Diese veränderte Wahrnehmung erschwert ihnen das Begreifen des Schulstoffs.</p>
+                    <p class="mb-4 text-slate-600 text-sm md:text-base">Kinder mit Legasthenie nehmen die Welt oft anders wahr als ihre Mitschüler – das erschwert ihnen das Begreifen des Schulstoffs. Genau da setze ich an.</p>
                     <ul class="space-y-2 text-slate-600 mb-4 list-disc list-outside text-sm md:text-base pl-5">
                         <li>Überprüfung der Wahrnehmung</li>
-                        <li>Stärken und Ressourcen erarbeiten</li>
+                        <li>Erarbeiten von Stärken und Ressourcen</li>
                         <li>Förderung von Konzentration</li>
                         <li>Lernen in Bewegung, z. B. Silben laufen</li>
                     </ul>
                 </div>
 
-                <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border-t-4 border-brand-yellow md:col-span-2">
+                <div class="offer-card border-brand-yellow md:col-span-2">
                     <h3 class="text-xl md:text-2xl font-serif text-slate-800 mb-3 md:mb-4">Lerncoaching</h3>
-                    <p class="text-slate-600 mb-3 md:mb-4 text-sm md:text-base">Beim Lerncoaching werden Schüler darin unterstützt, das Lernen effizienter, selbstständiger und nachhaltiger zu gestalten.</p>
-                    <p class="text-slate-600 text-sm md:text-base">Lernziele werden geklärt, passende Lernstrategien gesucht und Hindernisse überwunden. Unter anderem wird den Schülern das Anlegen einer Lernkartei, Lernpläne, Zeitmanagement oder das Visualisieren nahe gebracht.</p>
+                    <p class="text-slate-600 mb-3 md:mb-4 text-sm md:text-base">Beim Lerncoaching unterstütze ich Schüler dabei, ihr Lernen effizienter, selbstständiger und nachhaltiger zu gestalten.</p>
+                    <p class="text-slate-600 text-sm md:text-base">Gemeinsam klären wir Lernziele, erarbeiten passende Lernstrategien und überwinden Hindernisse – zum Beispiel durch das Anlegen einer Lernkartei, das Erstellen von Lernplänen, gutes Zeitmanagement oder hilfreiche Visualisierungen.</p>
                 </div>
             </div>
 
             <div class="mt-12 md:mt-16 text-center">
                 <h3 class="text-xl md:text-2xl font-serif text-slate-800 mb-4 md:mb-8">Spielerisch lernen & begreifen</h3>
-                <p class="text-sm md:text-base text-slate-600 mb-6 md:mb-8">Ganz wichtig ist uns auch, dass das Lernen wieder Spaß macht!</p>
+                <p class="text-sm md:text-base text-slate-600 mb-6 md:mb-8">Mir ist wichtig, dass das Lernen Ihrem Kind wieder Spaß macht!</p>
                 <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_1.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_2.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_3.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_4.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_5.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
-                    <div class="rounded-xl overflow-hidden shadow-sm border border-slate-200 aspect-square">
+                    <div class="game-tile">
                         <img src="images/lernspiel_6.jpg" alt="Lernspiel Material" class="w-full h-full object-cover bg-slate-200">
                     </div>
                 </div>
@@ -209,13 +186,13 @@
         <div class="max-w-4xl mx-auto text-center">
             <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-6 md:mb-10">Das Team</h2>
             <p class="text-base md:text-lg text-slate-600 mb-8 md:mb-10 px-2">
-                Inzwischen sind wir 2 Lerntherapeutinnen und 3 ehemalige Lehrerinnen mit viel Erfahrung. Wir stehen im regen Austausch, beraten uns gegenseitig und bilden uns fort.
+                Ich arbeite nicht allein: Inzwischen sind wir 2 Lerntherapeutinnen und 3 ehemalige Lehrerinnen mit viel Erfahrung. Wir tauschen uns regelmäßig aus, beraten uns gegenseitig und bilden uns stetig fort.
             </p>
 
             <div class="bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100 max-w-2xl mx-auto text-center md:text-left flex flex-col md:flex-row gap-6 md:gap-8 items-center md:items-start">
                 
                 <div class="w-32 h-32 md:w-40 md:h-40 shrink-0 rounded-full overflow-hidden border-4 border-brand-blue/20 shadow-sm mx-auto md:mx-0">
-                    <img src="images/leitung.jpg" alt="Portrait Birgit Schulz" class="w-full h-full object-cover bg-slate-200">
+                    <img src="images/leitung.jpg" alt="Portrait Birgit Schulz" class="w-full h-full object-cover object-[center_20%] bg-slate-200">
                 </div>
                 
                 <div>
@@ -239,33 +216,33 @@
         <div class="max-w-5xl mx-auto text-center">
             <h2 class="text-2xl md:text-3xl font-serif text-slate-800 mb-4">Erfolge & Referenzen</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6">
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Ich kann jetzt lesen!“
                 </blockquote>
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Mathe ist jetzt mein Lieblingsfach.“
                 </blockquote>
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Meine Lehrerin glaubt mir gar nicht mehr, dass ich Legastheniker bin!“
                 </blockquote>
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Mit dir macht es immer so viel Spaß!“
                 </blockquote>
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Das habe ich jetzt richtig gut verstanden.“
                 </blockquote>
-                <blockquote class="bg-white p-5 md:p-6 rounded-xl md:rounded-2xl shadow-sm border border-slate-100 text-slate-600 italic font-serif text-sm md:text-base">
+                <blockquote class="quote-card">
                     „Ich habe jetzt keine Angst mehr!“
                 </blockquote>
             </div>
         </div>
     </section>
 
-    <section id="kontakt" class="py-16 md:py-24 px-4 md:px-6 bg-brand-blue/5 text-center">
+    <section id="kontakt" class="py-16 md:py-20 px-4 md:px-6 bg-brand-blue/5 text-center">
         <div class="max-w-2xl mx-auto">
             <h2 class="text-2xl md:text-4xl font-serif text-slate-800 mb-4 md:mb-6">Lassen Sie uns sprechen</h2>
             <p class="text-base md:text-xl text-slate-600 mb-6 md:mb-10 px-2">
-                Vor einer Förderung erfolgt ein kostenloses, unverbindliches Informationsgespräch mit den Eltern.
+                Vor einer Förderung biete ich ein kostenloses, unverbindliches Informationsgespräch mit den Eltern an.
             </p>
             
             <div class="space-y-4 md:space-y-6 bg-white p-6 md:p-8 rounded-2xl md:rounded-3xl shadow-sm border border-slate-100">
@@ -284,24 +261,24 @@
 
     <footer class="bg-slate-800 text-slate-400 py-10 md:py-12 px-4 md:px-6 text-sm">
         <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8 text-center md:text-left">
-            <div>
+            <div id="impressum">
                 <h4 class="text-white font-serif text-base md:text-lg mb-3 md:mb-4">Kontakt & Impressum</h4>
                 <p class="mb-2">
                     <strong>Lerntherapie be-greifen</strong><br>
                     Birgit Schulz<br>
-                    [Ihre Straße / Hausnummer]<br>
-                    [Ihre PLZ / Ort]
+                    Lübecker Str. 4<br>
+                    24306 Plön
                 </p>
                 <p class="mb-2">
                     <strong>Kontakt:</strong><br>
                     Mobil: 0176 / 96 99 58 09<br>
-                    E-Mail: [Ihre E-Mail-Adresse]
+                    E-Mail: <a href="mailto:lerntherapiebegreifen@gmail.com" class="hover:text-white transition">lerntherapiebegreifen@gmail.com</a>
                 </p>
             </div>
             <div>
                 <h4 class="text-white font-serif text-base md:text-lg mb-3 md:mb-4">Rechtliches</h4>
-                <p class="mb-2 hover:text-white cursor-pointer transition">Datenschutzerklärung</p>
-                <p class="mb-2 hover:text-white cursor-pointer transition">Impressum</p>
+                <a href="datenschutz.html" class="block mb-2 hover:text-white transition">Datenschutzerklärung</a>
+                <a href="#impressum" class="block mb-2 hover:text-white transition">Impressum</a>
             </div>
         </div>
     </footer>
